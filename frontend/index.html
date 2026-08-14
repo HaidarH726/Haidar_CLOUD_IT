@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="H7DR Legend gaming marketplace">
+
+    <title>H7DR Legend | Gaming Marketplace</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+
+    <header class="main-header">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="#accounts">
+                    Accounts
+                </a>
+
+                <a href="sell.html">
+                    Sell
+                </a>
+
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+            </nav>
+
+            <!-- JavaScript creates Login / User / Logout here -->
+            <div id="auth-area" class="auth-area"></div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <p class="section-label">
+                    H7DR LEGEND
+                </p>
+
+                <h1>
+                    Find Your Next Gaming Account
+                </h1>
+
+                <p class="hero-text">
+                    Browse gaming accounts, discover available
+                    listings and find the account that fits you.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#accounts" class="primary-button">
+                        Browse Accounts
+                    </a>
+
+                    <a href="login.html" class="secondary-button" id="hero-login-button">
+                        Login
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             ACCOUNTS
+        ================================================== -->
+
+        <section id="accounts" class="accounts-section">
+
+            <div class="section-container">
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="section-label">
+                            MARKETPLACE
+                        </p>
+
+                        <h2>
+                            Available Accounts
+                        </h2>
+
+                    </div>
+
+                    <div>
+
+                        <p>
+                            Search by keyword, category or price.
+                        </p>
+
+                        <p id="results-count" class="results-count"></p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FILTERS -->
+
+                <div class="filters">
+
+                    <div class="form-group">
+
+                        <label for="search-input">
+                            Search
+                        </label>
+
+                        <input type="search" id="search-input" placeholder="Search listings...">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="category-filter">
+                            Category
+                        </label>
+
+                        <select id="category-filter">
+
+                            <option value="all">
+                                All Categories
+                            </option>
+
+                            <option value="fortnite">
+                                Fortnite
+                            </option>
+
+                            <option value="gta">
+                                GTA V
+                            </option>
+
+                            <option value="other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="price-filter">
+                            Maximum Price
+                        </label>
+
+                        <select id="price-filter">
+
+                            <option value="all">
+                                Any Price
+                            </option>
+
+                            <option value="50">
+                                Up to €50
+                            </option>
+
+                            <option value="100">
+                                Up to €100
+                            </option>
+
+                            <option value="250">
+                                Up to €250
+                            </option>
+
+                            <option value="500">
+                                Up to €500
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- JavaScript creates cards here -->
+
+                <div id="listing-container" class="listing-grid"></div>
+
+
+                <p id="no-results" class="empty-message" hidden>
+                    No listings match your search.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             SELL CTA
+        ================================================== -->
+
+        <section class="sell-banner">
+
+            <div class="section-container">
+
+                <div class="sell-banner-content">
+
+                    <div>
+
+                        <p class="section-label">
+                            SELL
+                        </p>
+
+                        <h2>
+                            Have an Account to List?
+                        </h2>
+
+                        <p>
+                            Members can create and manage their
+                            own marketplace listings.
+                        </p>
+
+                    </div>
+
+                    <a href="sell.html" class="primary-button">
+                        Create Listing
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer class="main-footer">
+
+        <div class="section-container footer-content">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+            <p>
+                Gaming marketplace project.
+            </p>
+
+            <p>
+                &copy; 2026 H7DR Legend
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: h7dr-order
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: h7dr-order
+
+  template:
+    metadata:
+      labels:
+        app: h7dr-order
+
+    spec:
+      containers:
+        - name: order
+          image: h7dr_cloud_it-order-service:latest
+          imagePullPolicy: Never
+
+          ports:
+            - containerPort: 8002
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: h7dr-order-service
+
+spec:
+  selector:
+    app: h7dr-order
+
+  ports:
+    - port: 8002
+      targetPort: 8002
+
+  type: ClusterIP

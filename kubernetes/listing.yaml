@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: h7dr-listing
+
+spec:
+  replicas: 1
+
+  selector:
+    matchLabels:
+      app: h7dr-listing
+
+  template:
+    metadata:
+      labels:
+        app: h7dr-listing
+
+    spec:
+      containers:
+        - name: listing
+          image: h7dr_cloud_it-listing-service:latest
+          imagePullPolicy: Never
+
+          ports:
+            - containerPort: 8001
+
+          envFrom:
+            - secretRef:
+                name: azure-storage-secret
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: h7dr-listing-service
+
+spec:
+  selector:
+    app: h7dr-listing
+
+  ports:
+    - port: 8001
+      targetPort: 8001
+
+  type: ClusterIP

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | H7DR Legend</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+
+            <nav class="main-nav" aria-label="Main navigation">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="index.html#accounts">
+                    Accounts
+                </a>
+
+            </nav>
+
+
+            <div id="auth-area" class="auth-area"></div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="login-page">
+
+            <div class="login-container">
+
+                <div class="login-heading">
+
+                    <p class="section-label">
+                        H7DR LEGEND
+                    </p>
+
+                    <h1>
+                        Welcome Back
+                    </h1>
+
+                    <p>
+                        Sign in to your account on H7DR Legend marketplace.
+                    </p>
+
+                </div>
+
+
+                <form id="login-form" novalidate>
+
+                    <div class="form-group">
+
+                        <label for="login-email">
+                            Email
+                        </label>
+
+                        <input type="email" id="login-email" autocomplete="email" required>
+
+                        <small id="login-email-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="login-password">
+                            Password
+                        </label>
+
+                        <input type="password" id="login-password" autocomplete="current-password" required>
+
+                        <small id="login-password-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <button type="submit" class="primary-button login-button">
+                        Login
+                    </button>
+
+
+                    <p id="login-error" class="login-error" hidden>
+                        Invalid email or password.
+                    </p>
+
+
+                    <p id="login-success" class="success-message" hidden>
+                        Login successful.
+                    </p>
+
+                </form>
+
+
+                <div class="demo-login">
+
+                    <p>
+                        Don't have an account?
+                        <a href="register.html" class="secondary-button create-account-button">
+                            Create Account
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="main-footer">
+
+        <div class="section-container footer-content">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+            <p>
+                Gaming marketplace project.
+            </p>
+
+            <p>
+                &copy; 2026 H7DR Legend
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

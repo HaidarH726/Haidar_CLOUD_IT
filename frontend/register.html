@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | H7DR Legend</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="index.html#accounts">
+                    Accounts
+                </a>
+
+            </nav>
+
+
+            <div id="auth-area" class="auth-area"></div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="login-page">
+
+            <div class="login-container">
+
+                <div class="login-heading">
+
+                    <p class="section-label">
+                        H7DR LEGEND
+                    </p>
+
+                    <h1>
+                        Create Account
+                    </h1>
+
+                    <p>
+                        Join H7DR Legend to save favorites,
+                        create listings and manage your account.
+                    </p>
+
+                </div>
+
+
+                <form id="register-form" novalidate>
+
+                    <!-- NAME -->
+
+                    <div class="form-group">
+
+                        <label for="register-name">
+                            Name
+                        </label>
+
+                        <input type="text" id="register-name" maxlength="80" autocomplete="name" required>
+
+                        <small id="register-name-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <!-- EMAIL -->
+
+                    <div class="form-group">
+
+                        <label for="register-email">
+                            Email
+                        </label>
+
+                        <input type="email" id="register-email" maxlength="120" autocomplete="email" required>
+
+                        <small id="register-email-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <!-- PASSWORD -->
+
+                    <div class="form-group">
+
+                        <label for="register-password">
+                            Password
+                        </label>
+
+                        <input type="password" id="register-password" minlength="8" autocomplete="new-password"
+                            required>
+
+                        <small id="register-password-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <!-- CONFIRM -->
+
+                    <div class="form-group">
+
+                        <label for="register-confirm-password">
+                            Confirm Password
+                        </label>
+
+                        <input type="password" id="register-confirm-password" minlength="8" autocomplete="new-password"
+                            required>
+
+                        <small id="register-confirm-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <button type="submit" class="primary-button login-button">
+                        Create Account
+                    </button>
+
+
+                    <p id="register-server-error" class="login-error" hidden></p>
+
+
+                    <p id="register-success" class="success-message" hidden>
+                        Account created successfully.
+                    </p>
+
+                </form>
+
+
+                <div class="demo-login">
+
+                    <p>
+                        Already have an account?
+                        <a href="login.html" class="secondary-button create-account-button">
+                            Login
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="main-footer">
+
+        <div class="section-container footer-content">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+            <p>
+                Gaming marketplace project.
+            </p>
+
+            <p>
+                &copy; 2026 H7DR Legend
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

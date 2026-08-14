@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | H7DR Legend</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="index.html#accounts">
+                    Accounts
+                </a>
+
+                <a href="sell.html">
+                    Sell
+                </a>
+
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+            </nav>
+
+            <div id="auth-area" class="auth-area"></div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section id="dashboard-root" class="dashboard-page">
+
+            <div class="section-container">
+
+                <p class="section-label">
+                    H7DR LEGEND
+                </p>
+
+                <h1>
+                    Dashboard
+                </h1>
+
+
+                <!-- =========================================
+                     NOT LOGGED IN
+                ========================================== -->
+
+                <div id="dashboard-login-message" class="login-panel" hidden>
+
+                    <h2>
+                        Login Required
+                    </h2>
+
+                    <p>
+                        Sign in to access your dashboard.
+                    </p>
+
+                    <a href="login.html?return=dashboard.html" class="primary-button">
+                        Login
+                    </a>
+
+                </div>
+
+
+                <!-- =========================================
+                     MEMBER
+                ========================================== -->
+
+                <div id="member-dashboard" hidden>
+
+                    <div class="dashboard-header">
+
+                        <div>
+
+                            <h2>
+                                Member Dashboard
+                            </h2>
+
+                            <p id="member-welcome" class="dashboard-intro"></p>
+
+                        </div>
+
+                        <a href="sell.html" class="primary-button">
+                            + New Listing
+                        </a>
+
+                    </div>
+
+
+                    <section class="dashboard-block">
+
+                        <h2>
+                            My Listings
+                        </h2>
+
+                        <div id="my-listings" class="dashboard-list"></div>
+
+                    </section>
+
+
+                    <section class="dashboard-block">
+
+                        <h2>
+                            My Favorites
+                        </h2>
+
+                        <div id="favorite-listings" class="dashboard-list"></div>
+
+                    </section>
+
+
+                    <section class="dashboard-block">
+
+                        <h2>
+                            My Purchases
+                        </h2>
+
+                        <div id="purchase-list" class="dashboard-list"></div>
+
+                    </section>
+
+
+                    <section class="dashboard-block">
+
+                        <h2>
+                            Received Inquiries
+                        </h2>
+
+                        <div id="member-inquiries" class="dashboard-list"></div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- =========================================
+                     MODERATOR
+                ========================================== -->
+
+                <div id="moderator-dashboard" hidden>
+
+                    <div class="dashboard-header">
+
+                        <div>
+
+                            <h2>
+                                Moderator Dashboard
+                            </h2>
+
+                            <p class="dashboard-intro">
+                                Review reported marketplace listings.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <section class="dashboard-block">
+
+                        <h2>
+                            Reported Listings
+                        </h2>
+
+                        <div id="reported-listings" class="dashboard-list"></div>
+
+                    </section>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="main-footer">
+
+        <div class="section-container footer-content">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+            <p>
+                Gaming marketplace project.
+            </p>
+
+            <p>
+                &copy; 2026 H7DR Legend
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

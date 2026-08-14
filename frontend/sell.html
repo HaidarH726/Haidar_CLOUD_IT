@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Create Listing | H7DR Legend</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="index.html#accounts">
+                    Accounts
+                </a>
+
+                <a href="sell.html">
+                    Sell
+                </a>
+
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+            </nav>
+
+            <div id="auth-area" class="auth-area"></div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="form-page">
+
+            <div class="form-container">
+
+                <p class="section-label">
+                    H7DR MARKETPLACE
+                </p>
+
+                <h1 id="form-page-title">
+                    Create a New Listing
+                </h1>
+
+                <p id="form-page-description" class="form-introduction">
+                    Add your gaming account to the marketplace.
+                </p>
+
+
+                <!-- Used when visitor/moderator tries to sell -->
+
+                <div id="sell-access-message" class="access-message" hidden></div>
+
+
+                <form id="listing-form" novalidate>
+
+                    <div class="form-group">
+
+                        <label for="listing-title">
+                            Listing Title
+                        </label>
+
+                        <input type="text" id="listing-title" maxlength="60" required
+                            placeholder="Example: OG Fortnite Account">
+
+                        <small id="title-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="listing-category">
+                            Game / Category
+                        </label>
+
+                        <select id="listing-category" required>
+                            <option value="">
+                                Select a category
+                            </option>
+
+                            <option value="fortnite">
+                                Fortnite
+                            </option>
+
+                            <option value="gta">
+                                GTA V
+                            </option>
+
+                            <option value="other">
+                                Other
+                            </option>
+                        </select>
+
+                        <small id="category-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="listing-price">
+                            Price (€)
+                        </label>
+
+                        <input type="number" id="listing-price" min="1" max="5000" step="1" required placeholder="200">
+
+                        <small id="price-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="listing-description">
+                            Description
+                        </label>
+
+                        <textarea id="listing-description" rows="6" maxlength="300" required
+                            placeholder="Describe the account, skins, rank and access..."></textarea>
+
+                        <small id="description-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="listing-seller">
+                            Seller Name
+                        </label>
+
+                        <input type="text" id="listing-seller" maxlength="40" required placeholder="Seller name">
+
+                        <small id="seller-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="form-actions">
+
+                        <button type="submit" id="listing-submit-button" class="primary-button">
+                            Create Listing
+                        </button>
+
+                        <a href="dashboard.html" class="secondary-button">
+                            Cancel
+                        </a>
+
+                    </div>
+
+
+                    <p id="form-success" class="success-message" hidden>
+                        Listing saved successfully.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="main-footer">
+
+        <div class="section-container footer-content">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+            <p>
+                Gaming marketplace project.
+            </p>
+
+            <p>
+                &copy; 2026 H7DR Legend
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

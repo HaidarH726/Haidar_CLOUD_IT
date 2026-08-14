@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "title": "OG Fortnite Account",
+        "category": "Fortnite",
+        "description": "Rare skins and OG cosmetics.",
+        "price": 199.99,
+        "seller": "Demo Seller",
+        "status": "available"
+    },
+    {
+        "id": 2,
+        "title": "GTA V Modded Account",
+        "category": "GTA",
+        "description": "High level account with vehicles and cash.",
+        "price": 79.99,
+        "seller": "CloudSeller",
+        "status": "available"
+    }
+]

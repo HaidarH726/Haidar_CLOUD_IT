@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Listing Details | H7DR Legend</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="index.html#accounts">
+                    Accounts
+                </a>
+
+                <a href="sell.html">
+                    Sell
+                </a>
+
+                <a href="dashboard.html">
+                    Dashboard
+                </a>
+            </nav>
+
+            <div id="auth-area" class="auth-area"></div>
+
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <!-- =================================================
+             LISTING DETAILS
+        ================================================== -->
+
+        <section class="details-page">
+
+            <div class="details-container">
+
+                <a href="index.html#accounts" class="back-link">
+                    ← Back to Accounts
+                </a>
+
+
+                <div id="listing-details"></div>
+
+
+                <div id="details-not-found" class="access-message" hidden>
+
+                    <h1>
+                        Listing Not Found
+                    </h1>
+
+                    <p>
+                        This listing does not exist or may
+                        have been removed.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             INQUIRY
+        ================================================== -->
+
+        <section id="inquiry-section" class="inquiry-section">
+
+            <div class="form-container">
+
+                <p class="section-label">
+                    CONTACT SELLER
+                </p>
+
+                <h2>
+                    Send an Inquiry
+                </h2>
+
+                <p class="form-introduction">
+                    Ask the seller a question about this listing.
+                </p>
+
+
+                <div id="inquiry-access-message" class="access-message" hidden></div>
+
+
+                <form id="inquiry-form" novalidate>
+
+                    <div class="form-group">
+
+                        <label for="inquiry-name">
+                            Your Name
+                        </label>
+
+                        <input type="text" id="inquiry-name" maxlength="50" required>
+
+                        <small id="inquiry-name-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="inquiry-email">
+                            Email
+                        </label>
+
+                        <input type="email" id="inquiry-email" maxlength="100" required>
+
+                        <small id="inquiry-email-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="inquiry-message">
+                            Message
+                        </label>
+
+                        <textarea id="inquiry-message" rows="5" maxlength="300" required></textarea>
+
+                        <small id="inquiry-message-error" class="error-message"></small>
+
+                    </div>
+
+
+                    <button type="submit" class="primary-button">
+                        Send Inquiry
+                    </button>
+
+
+                    <p id="inquiry-success" class="success-message" hidden>
+                        Your inquiry has been sent.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="main-footer">
+
+        <div class="section-container footer-content">
+
+            <a href="index.html" class="logo">
+                H7DR
+            </a>
+
+            <p>
+                Gaming marketplace project.
+            </p>
+
+            <p>
+                &copy; 2026 H7DR Legend
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

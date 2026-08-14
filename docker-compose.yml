@@ -1,0 +1,33 @@
+services:
+
+  auth-service:
+    build:
+      context: ./auth-service
+
+    container_name: h7dr-auth
+
+    ports:
+      - "8000:8000"
+
+
+  listing-service:
+    build:
+      context: ./listing-service
+
+    container_name: h7dr-listing
+
+    ports:
+      - "8001:8001"
+
+    environment:
+      - AZURE_STORAGE_CONNECTION_STRING=${AZURE_STORAGE_CONNECTION_STRING}
+
+
+  order-service:
+    build:
+      context: ./order-service
+
+    container_name: h7dr-order
+
+    ports:
+      - "8002:8002"
